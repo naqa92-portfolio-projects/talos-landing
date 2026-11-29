@@ -7,7 +7,7 @@ Landing page for `taloslab.cc` — Flask SSR + HTMX + TailwindCSS v4.
 - **Backend**: Flask + Gunicorn
 - **Frontend**: Jinja2 SSR + HTMX + TailwindCSS v4 + AlpineJS
 - **Data**: Kubernetes API — nodes, metrics, ArgoCD Applications, Crossplane XR Apps, HTTPRoutes
-- **Design**: palette « Xénon » — tokens dans `app/static/css/input.css`, source de vérité dans le skill `/youtube-identity` (`references/design-tokens.json`)
+- **Design**: palette « Xénon » — tokens dans `app/static/css/input.css`, palette de la chaîne dans `~/youtube-studio/brand/tokens.css`
 
 ## TailwindCSS
 
